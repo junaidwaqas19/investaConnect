@@ -1,0 +1,64 @@
+.authScreen{
+    height: 100vh;
+    max-height: 100vh;
+    overflow: hidden;
+    padding-right: 0 !important;
+}
+
+.authFormContainer{
+    height: 100vh;
+    padding: 0 7rem;
+
+    h1{
+        font-size: 24px;
+        font-weight: 600;
+    }
+
+    h2{
+        font-size: 20px;
+    }
+
+    form{
+        width: 100%;
+
+        label {
+            font-weight: 700;
+        }
+    }
+
+   
+}
+.authBanner{
+    object-fit: cover;
+    object-position: center;
+    position: relative; 
+}
+
+.authBanner img{
+    width: 100%;
+    height: 100%;
+}
+.button-box {
+    background-color: black; /* Dark background color */
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  .custom-button {
+    background-color: transparent;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+  }
+  
+  .text-center {
+    text-align: center;
+  }
+  
+  .mt-4 {
+    margin-top: 2rem; /* Adjust margin-top as needed */
+  }
+  .mb-10{
+    margin-bottom:4rem;
+  }
